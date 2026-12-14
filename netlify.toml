@@ -6,3 +6,8 @@
   from = "/api/tiktok"
   to = "/.netlify/functions/tiktok"
   status = 200
+
+[[redirects]]
+  from = "/api/tiktok-download"
+  to = "/.netlify/functions/tiktok-download"
+  status = 200
